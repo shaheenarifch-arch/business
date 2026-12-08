@@ -58,5 +58,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 10.0
+  },
+  {
+    "keyword": "what is seller financing when buying a business",
+    "title": "What Is Seller Financing When Buying a Business? Guide",
+    "description": "What is seller financing when buying a business? Learn how seller notes work, common problems, checks to run, and when to get professional advice.",
+    "file": "what-is-seller-financing-when-buying-a-business.html",
+    "date": "2026-12-08",
+    "archetype": "problem_solution",
+    "archetype_confidence": 0.57,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.4
   }
 ]
