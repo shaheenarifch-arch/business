@@ -72,5 +72,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.4
+  },
+  {
+    "keyword": "how to buy an existing small business",
+    "title": "How to Buy an Existing Small Business: A Practical Guide",
+    "description": "Learn how to buy an existing small business: define your criteria, find listings, value the company, run due diligence, finance the deal and close.",
+    "file": "how-to-buy-an-existing-small-business.html",
+    "date": "2026-12-16",
+    "archetype": "how_to",
+    "archetype_confidence": 0.81,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.55
   }
 ]
