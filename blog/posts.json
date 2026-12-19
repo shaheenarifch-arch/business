@@ -86,5 +86,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.55
+  },
+  {
+    "keyword": "what to check before buying a small business for sale",
+    "title": "What to Check Before Buying a Small Business for Sale",
+    "description": "Learn what to check before buying a small business for sale: financials, legal, operations, and deal terms, with a decision table and common mistakes.",
+    "file": "what-to-check-before-buying-a-small-business-for-sale.html",
+    "date": "2026-12-19",
+    "archetype": "buying_guide",
+    "archetype_confidence": 0.9,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.12
   }
 ]
