@@ -100,5 +100,13 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.12
+  },
+  {
+    "keyword": "b2b procurement guide",
+    "title": "B2B Procurement Guide: Suppliers, RFQs, Contracts and Costs",
+    "description": "How to buy for your business: write a clear RFQ, vet suppliers, compare total cost, use purchase orders and three-way matching, and avoid fake-invoice scams.",
+    "file": "b2b-procurement-supplier-selection-guide.html",
+    "date": "2026-12-20",
+    "archetype": "authority_guide"
   }
 ]
