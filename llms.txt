@@ -1,11 +1,12 @@
 # BusinessBuy.site
 
-> Explore business acquisition guides covering profitable businesses for sale, valuation, SBA financing, due diligence, deal sourcing, and acquisition planning.
+> Enter your cash and see which businesses for sale are within reach, then check what is left each year after the loan payment. Free guides to valuation, SBA and seller financing, due diligence and closing.
 
 This site publishes buying guides and product recommendations. Some links are affiliate links; see the affiliate disclosure page.
 
 ## Pages
-- [Businesses for Sale, Valuation & Acquisition Guides](https://businessbuy.site/): Explore business acquisition guides covering profitable businesses for sale, valuation, SBA financing, due diligence, deal sourcing, and acquisition planning.
+- [Tools for owners](https://businessbuy.site/tools/): Software, AI tools, label printers, net 30 accounts, a password manager and print on demand for small business owners.
+- [Businesses for sale: what can you afford to buy?](https://businessbuy.site/): Enter your cash and see which businesses for sale are within reach, then check what is left each year after the loan payment. Free guides to valuation, SBA and seller financing, due diligence and closing.
 - [Guides & buying advice](https://businessbuy.site/blog/): Independent buying guides from BusinessBuy about buying and selling small businesses: who each option suits and what to check before you buy.
 - [Buying a Business FAQ](https://businessbuy.site/faq/): Answers to common questions about buying a business: listings, how much money you need, SBA financing, valuation and due diligence.
 - [Buyer Resources: Guides to Buying a Business](https://businessbuy.site/services/): Start here: guides to finding, valuing, financing and checking a business before you buy, plus live listings in the USA, Canada, UK and Australia.

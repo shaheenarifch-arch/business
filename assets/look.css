@@ -1,0 +1,44 @@
+/* BusinessBuy shared look. Loaded last on every page. Help: README.md */
+@font-face{font-family:BBSerif;src:url(/assets/fonts/serif.woff2?v=1) format("woff2");font-weight:200 900;font-display:swap}
+@font-face{font-family:BBSans;src:url(/assets/fonts/sans.woff2?v=1) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--serif:BBSerif,Georgia,serif!important;--sans:BBSans,"Helvetica Neue",Arial,sans-serif!important;--navy:#0c1726;--ivory:#eef2f6;--line:#cdd6df;--muted:#465466;--gold:#1c4b7d!important;--gold2:#c9dcf0!important;--bronze:#1c4b7d;--bb-gold:#1c4b7d!important;--bb-gold2:#c9dcf0!important;--accent2:#1c4b7d!important;--blue:#1c4b7d!important;--green:#1c4b7d!important;--amber:#1c4b7d!important;--soft:#eef2f6!important;--slate:#eef2f6!important;--callout:#eef2f6!important;--callout-border:#eef2f6!important;--bb-ivory:#eef2f6!important}
+html{overflow-x:clip;scroll-padding-top:88px}
+body{margin:0;background:#fff!important;color:#1b2433!important;font-family:BBSans,"Helvetica Neue",Arial,sans-serif!important;font-size:17px;overflow-x:clip}
+button,input,select{font-family:inherit}
+h1,h2,h3{font-family:BBSerif,Georgia,serif!important;font-weight:600!important;letter-spacing:-.018em;text-wrap:balance}
+h1 em,h2 em,h3 em{font-style:normal!important;color:inherit!important}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #1c6fc4;outline-offset:3px}
+.bbh{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:70px;padding-inline:clamp(16px,3.6vw,56px);background:#0c1726;color:#fff;font-family:BBSans,Arial,sans-serif;font-size:16px;line-height:1.3}
+.bbh a{color:#fff;text-decoration:none}.bbh .lg{display:flex;align-items:center;gap:12px;font:600 1.4rem/1 BBSerif,Georgia,serif;letter-spacing:-.01em}.bbh .lg img{width:42px;height:42px;display:block}
+.bbh nav{display:flex;gap:28px;font-weight:500}.bbh nav a{padding:12px 0}.bbh nav a:hover{text-decoration:underline;text-underline-offset:7px}
+.bbh details{display:none;position:relative}.bbh summary{list-style:none;cursor:pointer;padding:11px 16px;border:1px solid #7f91a6;border-radius:4px;font-weight:600}.bbh summary::-webkit-details-marker{display:none}
+.bbh details div{position:absolute;right:0;top:calc(100% + 8px);display:grid;min-width:250px;padding:8px;background:#fff;border-radius:6px;box-shadow:0 16px 40px rgba(0,0,0,.28)}.bbh details div a{color:#0c1726;padding:13px 14px;font-weight:600}
+@media(max-width:940px){.bbh nav{display:none}.bbh details{display:block}}
+/* older page layouts */
+main img{max-width:100%}
+.eyebrow{display:none!important}
+.blog-hero,.page-hero{background:#eef2f6!important}.blog-hero h1,.page-hero h1{color:#0c1726!important}.blog-hero p,.page-hero p,.blog-hero .hero-sub{color:#33445a!important}
+main:not(.bbm) p a:not([class]),main:not(.bbm) li a:not([class]),main:not(.bbm) td a:not([class]){color:#1c4b7d!important}
+main:not(.bbm) a.btn,main:not(.bbm) .btn-gold,main:not(.bbm) a.home,main:not(.bbm) .pick-cta,main:not(.bbm) .cta a[class]{background:#1c4b7d!important;border-color:#1c4b7d!important;color:#fff!important;border-radius:4px!important;box-shadow:none!important;letter-spacing:0!important;text-transform:none!important}
+.site-shell .article-card{background:#fff;border:0!important;box-shadow:none!important;padding-inline:0}
+.bb-wrap{background:#fff!important}
+.gv-tag{background:#eef2f6!important;color:#0c1726!important;border-radius:4px!important;letter-spacing:0!important}
+.hero-image,.hero-image>div,.post-hero,.pick{box-shadow:none!important;border-radius:6px!important}
+.callout,.answer,section:has(>h2[id^="quick-answer"]){background:#eef2f6!important;border:0!important;border-radius:6px!important}
+footer,.bb-foot,.fs-footer{background:#0c1726!important;color:#c9d3df!important;border-top:0!important;margin-top:0!important}
+footer a,.bb-foot a,.fs-footer a{color:#fff!important}footer h3,.bb-foot h3,.foot-logo,.foot-logo span,.bb-flogo,.bb-flogo span,footer .fs-title,.fs-footer .fs-title{color:#fff!important}footer .disclosure,.foot-bottom p,.foot-intro,.bb-fintro{color:#c9d3df!important}
+footer .gs-powered-by a,.bb-foot .gs-powered-by a,.fs-footer .gs-powered-by a,.gs-powered-by a span,.gs-powered-by a b{color:#2563EB!important}
+.fs-nl button{background:#1c4b7d!important;color:#fff!important;border-radius:4px!important}.fs-nl input[type=email]{border-radius:4px!important}
+@media(max-width:700px){main table{display:block;max-width:100%;overflow-x:auto}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+footer .max,.fs-footer .max{max-width:1240px;margin:auto;padding-inline:clamp(16px,3.6vw,56px);box-sizing:border-box}footer .foot-grid{display:grid;gap:28px;padding:36px 0 26px}@media(min-width:760px){footer .foot-grid{grid-template-columns:1.7fr repeat(3,1fr)}}
+.foot-logo{font:600 1.5rem/1.2 BBSerif,Georgia,serif}.foot-intro{max-width:44ch;font-size:16px;line-height:1.5}footer .foot-col h3{font-size:1.1rem;margin:0 0 8px}footer .foot-col a{display:block;padding:6px 0;text-decoration:none;font-size:16px}footer .foot-col a:hover{text-decoration:underline}.foot-bottom{border-top:1px solid #33455b;padding:18px 0 6px;font-size:15px;line-height:1.5}.foot-bottom p{margin:0 0 8px;max-width:100ch}
+.toc{border:0!important;border-radius:6px!important}main table thead th{background:#0c1726!important;color:#fff!important}
+main [style*="#faf8f3"],main [style*="#fffbea"],main [style*="#fff8e"],main [style*="#fffaf0"],.live-box,.cta-box{background:#eef2f6!important}
+main .disclosure,main .disclosure *{color:#3b4a5d!important}main .disclosure a{color:#1c4b7d!important}
+main .aff h3,main .aff strong{color:#fff!important}main .aff p{color:#d3dce6!important}
+main .free{color:#0c1726!important;border-color:#8fa3ba!important}main .badge{background:#1c4b7d!important;color:#fff!important}
+.affbox{background:#eef2f6!important;border:0!important;border-radius:6px!important}.affbox small,.affbox p{color:#3b4a5d!important}
+body main:not(.bbm) .dark a:not([class]){color:#fff!important}footer p a:not([class]),.fs-footer p a,main~* .fs-contact a,body .fs-contact a:not([class]),.fs-strip .fs-contact a:not([class]){color:#fff!important}
+.tc-rail>.tc-own:first-child .tc-tag{color:#c9dcf0!important}.kp-eyebrow,.pf-aff-eyebrow{color:#fff!important}
+.gsx-sec.bbc{max-width:1200px;margin:48px auto;padding-inline:20px;box-sizing:border-box}
