@@ -87,6 +87,8 @@ jobs:
               changed += 1
           print("pages updated:", changed)
           PY
+      - name: Give new pages the shared BusinessBuy look
+        run: python3 scripts/apply_look.py && rm -rf scripts/__pycache__
       - name: Save
         run: |
           git config user.name "github-actions[bot]"
